@@ -1,0 +1,189 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a.logo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+header .navlist {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+header .navlist li {
+    margin: 0;
+}
+
+header .navlist a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+
+header .navlist a:hover {
+    background-color: #575757;
+    border-radius: 5px;
+}
+.admin-sec {
+    display: flex;
+    align-items: center;
+}
+
+.admin-sec .admin-info {
+    display: flex;
+    align-items: center;
+}
+
+.admin-sec .admin-info i {
+    margin-right: 5px;
+}
+
+.admin-sec form {
+    margin-left: 10px;
+}
+
+.admin-sec button {
+    background-color: #575757;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.admin-sec button:hover {
+    background-color: #444;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #333;
+    color: #fff;
+}
+
+td img {
+    width: 100px;
+}
+.actions button, .actions a {
+    margin: 5px;
+    padding: 5px 10px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.actions button:hover, .actions a:hover {
+    background-color: #333;
+}
+/* Style for the Add New Food Item button */
+button {
+    background-color: #333; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+  }
+  
+  /* Hidden class to initially hide the form */
+  .hidden {
+    display: none;
+  }
+  
+  /* Style for the form container */
+  #foodForm {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 20px auto;
+  }
+  
+  /* Style for form headings */
+  #foodForm h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* Style for form labels */
+  #foodForm label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  /* Style for form inputs and textareas */
+  #foodForm input[type="text"],
+  #foodForm input[type="file"],
+  #foodForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+  
+  /* Style for the submit button */
+  #foodForm input[type="submit"] {
+    background-color: #333; /* Green */
+    color: white;
+    border: none;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  /* Add responsiveness to the form */
+  @media screen and (max-width: 600px) {
+    #foodForm {
+      width: 100%;
+      padding: 15px;
+    }
+  }
+  

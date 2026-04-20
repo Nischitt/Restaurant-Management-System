@@ -1,0 +1,103 @@
+
+.logo {
+    font-size: 1.5em;
+    display: flex;
+    align-items: center;
+}
+
+.logo i {
+    margin-right: 5px;
+}
+.user-info i {
+    margin-right: 5px;
+}
+
+.user-info button {
+    background: #555;
+    color: #fff;
+    padding: 5px 0px;
+    border: none;
+    border-radius: 3px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.user-info button:hover {
+    background: #777;
+}
+
+.menu {
+    padding: 20px;
+    text-align: center;
+}
+
+.menu h1 {
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    color: #333;
+}
+
+.food-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.food-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    width: 300px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 400px;
+}
+
+.food-item img {
+    max-width: 100%;
+    border-radius: 5px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.food-item h2 {
+    margin: 10px 0;
+    font-size: 1.5em;
+    color: #333;
+}
+
+.food-item p {
+    color: #666;
+    flex-grow: 1;
+}
+
+.food-item span {
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+
+.food-item .btn {
+    background: #007bff;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.food-item .btn:hover {
+    background: #0056b3;
+}
+.cart-summary {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 50px;
+}
